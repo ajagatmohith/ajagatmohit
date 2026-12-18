@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jagat Mohith — AI Data Infrastructure Animations</title>
+<style>
+:root{color-scheme:dark;--bg:#0a1120;--panel:#101d30;--line:#263c51;--white:#f2f7ff;--muted:#a1b4c8;--teal:#62e8d1;--blue:#7aabff;--lilac:#baadff}
+*{box-sizing:border-box}body{margin:0;background:#060b14;color:var(--white);font-family:system-ui,sans-serif}
+main{max-width:1160px;margin:auto;padding:20px}.section{margin:0 auto 24px;overflow:hidden;position:relative;padding:26px 32px;border-radius:16px;border:1px solid #375368;background-color:var(--bg);background-image:linear-gradient(#111c2b 1px,transparent 1px),linear-gradient(90deg,#111c2b 1px,transparent 1px);background-size:28px 28px}
+.hero{display:grid;grid-template-columns:1.75fr 1fr;gap:28px;min-height:340px}.kicker,.tag,.foot,.stack,.metrics small{font:13px ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--teal)}
+h1{font-size:43px;line-height:1.13;letter-spacing:-.02em;margin:14px 0 20px}h2{font-size:29px;line-height:1.2;margin:8px 0 6px}p{margin:8px 0;color:var(--muted)}.role{font-size:19px;color:var(--teal)}.stack{font-size:14px;color:var(--muted)}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;border-top:1px solid var(--line);padding:15px 0 0;margin-top:24px}.metrics strong{font-size:29px;display:block;margin-bottom:5px}.metrics small{font-size:12px}
+.mini{padding:16px;border:1px solid #375368;background:#0e192a;border-radius:12px}.mini .node{margin:10px 0 0 28px;min-height:60px}.node{min-height:76px;border:1px solid var(--line);border-radius:10px;border-left:4px solid var(--accent,var(--teal));background:var(--panel);display:flex;flex-direction:column;justify-content:center;padding:12px 14px}
+.node strong{font-size:18px;white-space:nowrap}.node small{font-size:12px;line-height:1.4;color:var(--muted);margin-top:5px}.mini-flow{position:relative}.mini-flow:before{content:"";position:absolute;top:16%;height:73%;width:2px;background:#487586;left:10px}.mini-flow:after{content:"";position:absolute;left:7px;top:15%;width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 12px var(--teal);animation:down 4s linear infinite}.mini .node:before{content:"";position:absolute;left:10px;width:18px;height:2px;background:#487586;}
+@keyframes down{to{top:89%}}
+.trace{height:2px;background:#487586;position:relative;overflow:visible;min-width:25px}.trace:after{content:"";position:absolute;width:8px;height:8px;left:0;top:-3px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px var(--teal);animation:stream 1.6s linear infinite;animation-delay:var(--delay,0s)}
+@keyframes stream{from{left:0;opacity:.35}25%,75%{opacity:1}to{left:100%;opacity:.35}}
+.flow{display:grid;grid-template-columns:1fr 25px 1fr 25px 1fr 25px 1fr 25px 1fr;align-items:center;gap:0;margin:34px 0 26px}.foot{border-top:1px solid var(--line);margin-top:22px;padding-top:12px;color:var(--muted);font-size:12px}
+.feedback{position:relative;height:55px;margin:0 9% 0 30%;border:2px solid #725faf;border-radius:0 0 10px 10px;border-top:0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:0}
+.feedback span{position:relative;bottom:-11px;background:#1b1a35;border:1px solid #725faf;border-radius:6px;padding:7px 10px;color:var(--lilac);font:12px ui-monospace,monospace}
+.feedback:after{content:"";position:absolute;bottom:-5px;right:0;width:8px;height:8px;border-radius:50%;background:var(--lilac);box-shadow:0 0 10px var(--lilac);animation:back 3.8s linear infinite}
+@keyframes back{to{right:100%}}
+@media(max-width:800px){.hero{grid-template-columns:1fr}h1{font-size:36px}.flow{grid-template-columns:1fr;gap:8px;margin-top:20px}.trace{width:2px;height:18px;margin:auto;min-width:0}.trace:after{top:0;left:-3px;animation:down 1s linear infinite}.feedback{margin:0 10%}.metrics small{font-size:11px}.section{padding:20px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+</style>
+</head>
+<body><main>
+<section class="section hero" aria-label="Animated professional profile">
+<div><div class="kicker">DATA ENGINEERING / AI INFRASTRUCTURE</div><h1>JAGAT MOHITH<br>ANDHAVARAPU</h1><div class="role">Data Engineer · Cloud Lakehouse · RAG Systems</div><p class="stack">Python / PySpark / AWS / Databricks / Snowflake</p>
+<div class="metrics"><div><strong>500 GB</strong><small>DAILY PROCESSING</small></div><div><strong>10×</strong><small>ANALYTICS SPEED</small></div><div><strong>40%</strong><small>LESS MANUAL REVIEW</small></div></div></div>
+<div class="mini"><div class="tag">DATA PLATFORM / CONCEPT VIEW</div><div class="mini-flow">
+<div class="node"><strong>INGEST</strong><small>Python · Kafka</small></div><div class="node" style="--accent:var(--blue)"><strong>LAKEHOUSE</strong><small>Spark · Delta Lake</small></div><div class="node" style="--accent:var(--lilac)"><strong>RETRIEVE</strong><small>Pinecone · RAG</small></div>
+</div></div></section>
+<section class="section" aria-label="Animated lakehouse data flow"><div class="kicker">LAKEHOUSE / DATA FLOW</div><h2>From raw events to reliable analytics</h2><p>Conceptual architecture · batch and streaming patterns</p>
+<div class="flow"><div class="node"><strong>Sources</strong><small>Docs + events</small></div><div class="trace"></div><div class="node"><strong>Ingestion</strong><small>Kafka / Airflow</small></div><div class="trace" style="--delay:-.4s"></div><div class="node" style="--accent:var(--blue)"><strong>Lakehouse</strong><small>Spark / Delta</small></div><div class="trace" style="--delay:-.8s"></div><div class="node" style="--accent:var(--blue)"><strong>Validation</strong><small>dbt / schemas</small></div><div class="trace" style="--delay:-1.2s"></div><div class="node" style="--accent:var(--lilac)"><strong>Consumers</strong><small>BI / AI</small></div></div>
+<div class="foot">Illustrative data engineering workflow | Not connected to live systems</div></section>
+<section class="section" aria-label="Animated RAG evaluation workflow"><div class="kicker">AI DATA INFRASTRUCTURE / RAG</div><h2>Grounded retrieval starts with data</h2><p>Conceptual document-processing and evaluation workflow</p>
+<div class="flow"><div class="node"><strong>Document ingest</strong><small>AWS S3 / Glue</small></div><div class="trace"></div><div class="node"><strong>Chunk + embed</strong><small>Python / LlamaIndex</small></div><div class="trace" style="--delay:-.4s"></div><div class="node" style="--accent:var(--blue)"><strong>Vector index</strong><small>Pinecone</small></div><div class="trace" style="--delay:-.8s"></div><div class="node" style="--accent:var(--blue)"><strong>Retrieve context</strong><small>Semantic search</small></div><div class="trace" style="--delay:-1.2s"></div><div class="node" style="--accent:var(--lilac)"><strong>RAG evaluation</strong><small>Relevance / quality</small></div></div><div class="feedback"><span>QUALITY FEEDBACK LOOP</span></div>
+<div class="foot" style="margin-top:34px">Illustrative project pattern | Evaluation feedback supports retrieval quality</div></section>
+</main></body>
+</html>
